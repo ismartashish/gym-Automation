@@ -1,0 +1,22 @@
+:root {
+  --bg-primary: #090a0c;
+  --bg-secondary: #111317;
+  --bg-card: rgba(20, 22, 27, 0.78);
+  --bg-card-hover: rgba(28, 31, 38, 0.9);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text-primary: #f5f7fa;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+
+  --accent: #a3e635;
+  --accent-orange: #ff5500;
+  --accent-hover: #84cc16;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --error: #ef4444;
+
+  --font-display: 'Oswald', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+}
